@@ -32,9 +32,6 @@
 你可以通过`node -v`命令来检测是否安装成功：
 ![](http://images.cnitblog.com/blog/620714/201501/062052131252466.png)
 
-### 后话
-本教程旨在给出一个实战教程，这一章主要是介绍Nodejs和JavaScript的运行原理，上一章讲解了MongoDB的入门教程，如果你想跟随本教程学习，可以从上一篇文章看起[《Node+Express+MongoDB+Socket.io搭建实时聊天应用实战教程(一)--MongoDB入门》](http://www.cnblogs.com/yuanzm/p/4179766.html),与大家探讨技术。本系列教程同步到个人的Github：[https://github.com/yuanzm/MongoDB-demo](https://github.com/yuanzm/MongoDB-demo).如需转载，请务必注明原文链接
-
 ### 参考资料
 [http://www.infoq.com/cn/articles/tyq-nodejs-event](http://www.infoq.com/cn/articles/tyq-nodejs-event) 
 [http://www.jb51.net/article/53812.htm](http://www.jb51.net/article/53812.htm)
